@@ -1,46 +1,34 @@
-# Gestión de tareas y proyectos con Trello
+## Tablero de Trello
 
-Repositorio académico sobre el uso de **Trello** como herramienta de gestión de tareas y proyectos. El trabajo práctico utiliza un tablero Kanban para organizar las actividades de un proyecto universitario.
+El proyecto se desarrolló utilizando Trello como herramienta de gestión y organización de tareas mediante la metodología Kanban.
 
-## Objetivo
+**Enlace al tablero:** [Ver tablero de Trello]((https://trello.com/b/PshIl6wF/%F0%9F%8E%93-gestion-de-tareas-del-proyecto-universitario))
 
-Mostrar cómo se puede planificar, asignar, supervisar y completar el trabajo de un equipo mediante tableros, listas y tarjetas de Trello.
+## Evidencias del proyecto
 
-## Tablero de demostración
+Se presentan capturas que muestran la implementación y utilización de las funcionalidades principales de Trello.
 
-> Reemplazar este texto por el enlace público o compartido del tablero del equipo.
+| Evidencia | Descripción |
+|---|---|
+| tablero-general.png | Vista general del tablero y sus listas. |
+| detalle-tarjeta.png | Descripción de tareas, responsables y fechas de vencimiento. |
+| checklist-y-adjuntos.png | Listas de verificación, actividades y archivos adjuntos. |
 
-**Enlace al tablero:** [Agregar enlace de Trello aquí](#)
+Las evidencias se encuentran en la carpeta `evidencias/`.
 
-## Estructura del repositorio
+## Ejemplos funcionales
 
-- `documentacion/`: explicación de Trello y del flujo de trabajo.
-- `ejemplos/`: ejemplos aplicables a un proyecto académico.
-- `evidencias/`: capturas del tablero y de sus tarjetas.
+El repositorio contiene ejemplos prácticos sobre:
 
-## Ejemplo práctico incluido
+- Organización de tareas mediante tableros Kanban.
+- Creación y configuración de tarjetas.
+- Clasificación de actividades y prioridades.
+- Seguimiento del progreso de un proyecto.
 
-El tablero del equipo organiza las actividades en tres estados:
+## Herramienta utilizada
 
-1. **Por hacer:** actividades pendientes.
-2. **En curso:** actividades que el equipo está desarrollando.
-3. **Completado:** actividades terminadas.
+**Trello:** plataforma colaborativa para administrar proyectos, asignar responsabilidades, establecer fechas de vencimiento y realizar seguimiento de actividades.
 
-Las tarjetas representan tareas concretas. Pueden incluir responsables, fechas límite, etiquetas, descripciones y listas de verificación.
+## Conclusión
 
-## Cómo revisar el ejemplo
-
-1. Abrir el enlace del tablero de Trello.
-2. Revisar las listas y las tarjetas.
-3. Abrir algunas tarjetas para observar responsables, fechas y detalles.
-4. Comparar el flujo con los ejemplos de la carpeta `ejemplos/`.
-
-## Integrantes
-
-- Agregar nombre del integrante 1.
-- Agregar nombre del integrante 2.
-- Agregar nombre del integrante 3.
-
-## Alcance
-
-Este repositorio documenta un ejemplo académico de gestión de tareas con Trello. No contiene una aplicación propia ni pretende replicar el servicio de Trello.
+El uso de Trello permite organizar las actividades de un proyecto universitario, distribuir responsabilidades entre los integrantes y supervisar el avance de las tareas de manera colaborativa.
