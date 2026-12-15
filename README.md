@@ -57,7 +57,7 @@ trello-gestion-proyectos/
 │   ├── README.md
 │   ├── tablero general.jpeg
 │   ├── detalle de tarjeta.jpeg
-│   └── checklist.jepg
+│   └── checklist.jpeg
 │
 └── README.md
 ```
