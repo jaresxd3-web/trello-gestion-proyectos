@@ -1,12 +1,15 @@
-# Evidencias del tablero
+# Evidencias del proyecto
 
-Guardar aquí capturas reales del tablero del equipo.
+En esta carpeta se encuentran las capturas de pantalla que demuestran la aplicación de las funcionalidades de Trello durante el desarrollo del proyecto.
 
-Archivos sugeridos:
+## 1. Tablero general
 
-- `tablero-general.png`: vista completa con las listas Por hacer, En curso y Completado.
-- `detalle-tarjeta.png`: tarjeta abierta mostrando descripción, responsable o fecha.
-- `checklist.png`: lista de verificación de una tarea.
-- `automatizacion.png`: regla de Butler, solo si fue configurada y probada.
+Muestra la organización del proyecto mediante las listas Por hacer, En curso y Completado.
 
-No incluir capturas ficticias ni información privada de los integrantes.
+## 2. Detalle de tarjeta
+
+Permite observar la información de una actividad, los integrantes responsables, la fecha de vencimiento y los comentarios.
+
+## 3. Checklist y archivos adjuntos
+
+Muestra el uso de listas de verificación para dividir las actividades en tareas pequeñas y la incorporación de archivos adjuntos.
